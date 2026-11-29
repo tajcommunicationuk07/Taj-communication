@@ -1,208 +1,213 @@
-
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Taj Communication</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: Arial, sans-serif;
-    }
+<title>Taj Communication | Mobile Store</title>
 
-    body {
-      background: #f4f7fb;
-      color: #222;
-    }
+<style>
+*{
+  box-sizing:border-box;
+}
 
-    header {
-      background: linear-gradient(135deg, #0d47a1, #00bcd4);
-      color: white;
-      text-align: center;
-      padding: 35px 15px;
-    }
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f4f6f9;
+  color:#222;
+}
 
-    header h1 {
-      font-size: 32px;
-      margin-bottom: 10px;
-    }
+header{
+  background:linear-gradient(135deg,#111827,#2563eb);
+  color:white;
+  text-align:center;
+  padding:30px 15px;
+}
 
-    header p {
-      font-size: 16px;
-    }
+header h1{
+  margin:0;
+  font-size:30px;
+}
 
-    .notice {
-      background: #e8f5e9;
-      color: #166534;
-      text-align: center;
-      padding: 15px;
-      font-weight: bold;
-    }
+header p{
+  margin-top:10px;
+}
 
-    .section-title {
-      text-align: center;
-      margin: 30px 0 20px;
-    }
+.info{
+  background:white;
+  padding:15px;
+  text-align:center;
+  margin:15px;
+  border-radius:12px;
+}
 
-    .products {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-      gap: 15px;
-      padding: 15px;
-      max-width: 1000px;
-      margin: auto;
-    }
+h2.section-title{
+  text-align:center;
+  margin:25px 10px;
+}
 
-    .card {
-      background: white;
-      padding: 20px;
-      border-radius: 15px;
-      text-align: center;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-    }
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  gap:15px;
+  padding:15px;
+}
 
-    .card h2 {
-      font-size: 20px;
-      margin-bottom: 10px;
-      color: #0d47a1;
-    }
+.card{
+  background:white;
+  border-radius:15px;
+  padding:15px;
+  box-shadow:0 3px 12px rgba(0,0,0,0.08);
+  text-align:center;
+}
 
-    .card p {
-      margin: 8px 0;
-    }
+.card img{
+  width:100%;
+  height:160px;
+  object-fit:contain;
+}
 
-    .price {
-      font-size: 18px;
-      font-weight: bold;
-      color: #13803d;
-    }
+.card h3{
+  font-size:18px;
+  margin:10px 0;
+}
 
-    .shop-info {
-      background: white;
-      margin: 25px 15px;
-      padding: 25px;
-      border-radius: 15px;
-      text-align: center;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-    }
+.price{
+  color:#15803d;
+  font-size:20px;
+  font-weight:bold;
+}
 
-    .shop-info p {
-      margin: 12px 0;
-      line-height: 1.6;
-    }
+.available{
+  display:inline-block;
+  background:#dcfce7;
+  color:#166534;
+  padding:6px 10px;
+  border-radius:20px;
+  font-size:13px;
+  margin-top:8px;
+}
 
-    .map-btn {
-      display: inline-block;
-      margin-top: 15px;
-      padding: 12px 20px;
-      background: #0d47a1;
-      color: white;
-      text-decoration: none;
-      border-radius: 8px;
-    }
+footer{
+  background:#111827;
+  color:white;
+  text-align:center;
+  padding:25px 15px;
+  margin-top:30px;
+}
 
-    footer {
-      background: #111827;
-      color: white;
-      text-align: center;
-      padding: 20px;
-      margin-top: 30px;
-    }
-  </style>
+footer p{
+  margin:8px 0;
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <h1>Taj Communication</h1>
-    <p>Dehradun ka apna Mobile Store</p>
-  </header>
+<header>
+  <h1>Taj Communication</h1>
+  <p>Dehradun ki Apni Mobile Store</p>
+</header>
 
-  <div class="notice">
-    🛍️ Only Offline Shopping Available
+<div class="info">
+  <h3>Welcome to Taj Communication</h3>
+  <p>Yahan alag-alag brands ke mobile phones available hain.</p>
+  <p><b>Shopping Only at Our Store</b></p>
+</div>
+
+<h2 class="section-title">Available Mobile Models</h2>
+
+<div class="products">
+
+  <!-- Mobile 1 -->
+  <div class="card">
+    <img src="https://placehold.co/300x300?text=Samsung"
+         alt="Samsung Mobile">
+    <h3>Samsung Galaxy A07</h3>
+    <h3>Samsung Galaxy A36</h3>
+    <h3>Samsung Galaxy F17</h3>
+    <h3>Samsung Galaxy All Latest phones</h3>
+    <p class="price">Visit</p>
+    <span class="available">Available</span>
   </div>
 
-  <h2 class="section-title">Our Mobile Brands</h2>
+  <!-- Mobile 2 -->
+  <div class="card">
+    <img src="https://placehold.co/300x300?text=Vivo"
+         alt="Vivo Mobile">
+    <h3>Vivo Y11</h3>
+    <h3>Vivo Y21</h3>
+    <h3>Vivo Y31t</h3>
+    <h3>Vivo Y51pro</h3>
+    <h3>Vivo v70</h3>
+    <h3>Vivo v80</h3>
+    <h3>Vivo S2</h3>
+    <h3>Vivo All Latest mobile phones</h3>
+    
+    <p class="price">VisitNow</p>
+    <span class="available">Available</span>
+  </div>
 
-  <section class="products">
+  <!-- Mobile 3 -->
+  <div class="card">
+    <img src="https://placehold.co/300x300?text=OPPO"
+         alt="OPPO Mobile">
+    <h3>OPPO A6c</h3>
+    <h3>OPPO A6pro</h3>
+    <h3>OPPO A6s</h3>
+    <h3>OPPO F33</h3>
+    <h3>OPPO F33pro</h3>
+    <h3>OPPO Reno16c</h3>
+    <h3>OPPO Reno16</h3>
+    <h3>OPPO X10</h3>
+    <h3>OPPO All Latest Mobile Phones</h3>
+    <p class="price">VisitNow</p>
+    <span class="available">Available</span>
+  </div>
 
-    <div class="card">
-      <h2>Samsung</h2>
-      <p>Latest Samsung Smartphones</p>
-      <p class="price">Visit Store</p>
-    </div>
+  <!-- Mobile 4 -->
+  <div class="card">
+    <img src="https://placehold.co/300x300?text=Realme"
+         alt="Realme Mobile">
+    <h3>Realme C83</h3>
+    <h3>Realme C85</h3>
+    <h3>Realme C100x</h3>
+    <h3>Realme P4r</h3>
+    <h3>Realme 16x</h3>
+    <h3>Realme 16</h3>
+    <h3>Realme All Latest Mobile Phones</h3>
+    <p class="price">VisitNow</p>
+    <span class="available">Available</span>
+  </div>
 
-    <div class="card">
-      <h2>Apple iPhone</h2>
-      <p>Latest iPhone Models</p>
-      <p class="price">Visit Store</p>
-    </div>
+  <!-- Mobile 5 -->
+  <div class="card">
+    <img src="https://placehold.co/300x300?text=iPhone"
+         alt="Apple iPhone">
+    <h3>iPhone 13</h3>
+    <p class="price">₹39,999</p>
+    <span class="available">Available</span>
+  <img src="https://placehold.co/300x300?text=iPhone"
+        alt="iPhone"
+     <h3>iPhone 13</h3>
+     <h3>iPhone 13pro</h3>
+     <h3>iPhone 14pro</h3>
+     <h3>iPhone 15pro</h3>
+     <h3>iPhone 16pro</h3>
+     <h3>iPhone 17pro</h3>
+     <h3>iPhone 18pro</h3>
+     <h3>IPONES All Latest Mobile Phones</h3>
+    <p class="price">VisitNow</p>
+    <span class="available">Available</span>
+</div>
 
-    <div class="card">
-      <h2>Vivo</h2>
-      <p>Latest Vivo Smartphones</p>
-      <p class="price">Visit Store</p>
-    </div>
-
-    <div class="card">
-      <h2>OPPO</h2>
-      <p>Latest OPPO Smartphones</p>
-      <p class="price">Visit Store</p>
-    </div>
-
-    <div class="card">
-      <h2>Realme</h2>
-      <p>Latest Realme Smartphones</p>
-      <p class="price">Visit Store</p>
-    </div>
-
-    <div class="card">
-      <h2>Accessories</h2>
-      <p>Chargers, Earphones & More</p>
-      <p class="price">Visit Store</p>
-    </div>
-
-  </section>
-
-  <section class="shop-info">
-
-    <h2>Visit Our Store</h2>
-
-    <p>
-      📍 Banjarawala Road, Kargi Grant,
-      Dehradun, Uttarakhand
-    </p>
-
-    <p>
-      All latest mobile phones and accessories
-      available at our store.
-    </p>
-
-    <p>
-      💳 Finance options available
-    </p>
-
-    <p>
-      🛒 Online orders are not available.
-      Shopping is only available at our shop.
-    </p>
-
-    <a class="map-btn"
-       href="https://www.google.com/maps/search/?api=1&query=Taj+Communication+Banjarawala+Road+Dehradun"
-       target="_blank">
-       View Location on Google Maps
-    </a>
-
-  </section>
-
-  <footer>
-    <p>© 2026 Taj Communication</p>
-    <p>Visit Our Shop in Dehradun</p>
-  </footer>
+<footer>
+  <h2>Taj Communication</h2>
+  <p>Mobile Phones & Accessories</p>
+  <p>Banjarawala Road, Dehradun</p>
+  <p>Visit Our Store for Purchase</p>
+</footer>
 
 </body>
 </html>
